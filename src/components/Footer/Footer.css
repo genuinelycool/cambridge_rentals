@@ -1,0 +1,36 @@
+.footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    /* Ensure the footer stays above other content */
+    z-index: 10;
+    background-color: #262637;
+    color: #FFFFFF;
+    font-size: 1rem; /* 16px = 1rem */
+    text-align: center;
+    padding: 0.625rem; /* 10px / 16px = 0.625rem */
+}
+
+.message {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer .icon {
+    margin-right: 0.5rem; /* 8px / 16px = 0.5rem */
+    color: #2CDEB6;
+}
+
+.footer .status {
+    font-weight: bold;
+}
+
+.footer .status.open {
+    color: #2CDEB6;
+}
+
+.footer .status.closed {
+    color: #DC3545;
+}
