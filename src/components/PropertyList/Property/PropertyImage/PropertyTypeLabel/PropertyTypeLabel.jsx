@@ -1,7 +1,7 @@
 import "./PropertyTypeLabel.css";
 
-const PropertyTypeLabel = () => {
-  return <div ></div>;
+const PropertyTypeLabel = ({ type }) => {
+  return <div className="property-type-label">{type}</div>;
 };
 
 export default PropertyTypeLabel;

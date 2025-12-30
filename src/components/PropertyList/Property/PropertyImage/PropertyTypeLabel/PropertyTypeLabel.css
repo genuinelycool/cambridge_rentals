@@ -1,0 +1,13 @@
+.property-type-label {
+    position: absolute;
+    top: 0.625rem; /* 10px = 0.625 rem */
+    right: 0.625rem; /* 10px = 0.625 rem */
+    background-color: rgba(44, 222, 182, 0.9);
+    color: #ffffff;
+    /* 5px = 0.3125 rem, 10px = 0.625rem */
+    padding: 0.3125rem 0.625rem;
+    border-radius: 0.25rem; /* 4px = 0.25rem */
+    font-size: 0.75rem; /* 12px = 0.75rem */
+    font-weight: bold;
+    text-transform: uppercase;
+}
