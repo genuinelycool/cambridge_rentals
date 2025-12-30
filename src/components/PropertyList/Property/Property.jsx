@@ -1,9 +1,26 @@
 import "./Property.css";
+import PropertyImage from "./PropertyImage/PropertyImage";
 
-const Property = () => {
+const Property = ({
+  image,
+  bedrooms,
+  bathrooms,
+  address,
+  rent,
+  surface,
+  available,
+  data,
+  type,
+}) => {
   return (
-    <div>
-      
+    <div 
+      className="property-card" 
+      style={{ opacity: !available ? "0.5" : "1" }}
+    >
+      <PropertyImage image={image}>
+        property details
+      </PropertyImage>
+      <div>Property Attributes.</div>
     </div>
   );
 };

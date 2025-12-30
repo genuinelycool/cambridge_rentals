@@ -6,6 +6,7 @@ html {
 .app {
     /* Default margin-top */
     margin-top: 4rem;
+    margin-bottom: 8rem;
 }
 
 /* Media query for screens under 800px */

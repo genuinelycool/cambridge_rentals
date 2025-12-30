@@ -1,0 +1,9 @@
+.property-list {
+    /* Use flexbox for layout */
+    display: flex;
+    /* Allow wrapping of items to new rows */
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.25rem; /* 20px = 1.25rem */
+    padding: 1.25rem; /* 20px = 1.25rem */
+}
