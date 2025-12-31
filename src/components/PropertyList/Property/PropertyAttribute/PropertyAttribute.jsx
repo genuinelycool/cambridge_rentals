@@ -1,9 +1,14 @@
 import "./PropertyAttribute.css";
 
-const PropertyAttribute = () => {
+const PropertyAttribute = ({ text, color = "#444", bold }) => {
+  const style = { color, fontWeight: bold ? "bold" : "normal" };
+  
   return (
-    <p>
-      
+    <p 
+      className="property-attribute"
+      style={style}
+    >
+      {text}
     </p>
   );
 };

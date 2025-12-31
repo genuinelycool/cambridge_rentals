@@ -4,6 +4,7 @@ import PropertyTypeLabel from "./PropertyImage/PropertyTypeLabel/PropertyTypeLab
 import PropertyBanner from "./PropertyImage/PropertyBanner/PropertyBanner";
 import IconWithText from "./PropertyImage/IconWithText/IconWithText";
 import { Bath, Bed, Maximize } from "lucide-react";
+import PropertyAttribute from "./PropertyAttribute/PropertyAttribute";
 
 const Property = ({
   image,
@@ -13,7 +14,7 @@ const Property = ({
   rent,
   surface,
   available,
-  data,
+  date,
   type,
 }) => {
   return (
@@ -21,6 +22,7 @@ const Property = ({
       className="property-card" 
       style={{ opacity: !available ? "0.5" : "1" }}
     >
+      
       <PropertyImage image={image}>
         <PropertyTypeLabel type={type} />
         {!available && <PropertyBanner />}
@@ -41,7 +43,15 @@ const Property = ({
           />
         </div>
       </PropertyImage>
-      <div>Property Attributes.</div>
+      
+      <PropertyAttribute text={address} />
+      <PropertyAttribute 
+        text={`$${rent} / month`} 
+        color="#2CDEB6" 
+        bold 
+      />
+      <PropertyAttribute text={`Available from: ${date}`} />
+      
     </div>
   );
 };
